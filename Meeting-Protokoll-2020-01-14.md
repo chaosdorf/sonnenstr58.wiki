@@ -1,4 +1,4 @@
-# Meeting-Protokoll 2020-01-14
+## Anwesende
 
 @xportdusdorf, @cookie15, @nomaster
 
