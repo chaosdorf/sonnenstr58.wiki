@@ -1,5 +1,7 @@
 # Meeting-Protokoll 2020-01-28
 
+Aktuelle Version des Plans: [v0.11](https://github.com/chaosdorf/sonnenstr58/releases/tag/v0.11)
+
 ## Anwesend
 @xportdusdorf
 @nomaster
